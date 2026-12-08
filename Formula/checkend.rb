@@ -3,28 +3,28 @@
 class Checkend < Formula
   desc "Command-line client for Checkend: stats, events, funnels and exports"
   homepage "https://github.com/Checkend/checkend-cli"
-  version "1.0.0"
+  version "1.1.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Checkend/checkend-cli/releases/download/v1.0.0/ce_1.0.0_darwin_arm64.tar.gz"
-      sha256 "d570e62fa88bec4b26e328f9011a6ae7b04deae57ab5d859d6fde5f4debdd882"
+      url "https://github.com/Checkend/checkend-cli/releases/download/v1.1.0/ce_1.1.0_darwin_arm64.tar.gz"
+      sha256 "c4cd9b080c8db9d8384c844bb9e0f1e74d77bc4bb88551443bd623d079b8b962"
     end
     on_intel do
-      url "https://github.com/Checkend/checkend-cli/releases/download/v1.0.0/ce_1.0.0_darwin_amd64.tar.gz"
-      sha256 "b23bc8676ef057e82e114db416369cdc8ece711d7edcf6143a4e2cd8da49c819"
+      url "https://github.com/Checkend/checkend-cli/releases/download/v1.1.0/ce_1.1.0_darwin_amd64.tar.gz"
+      sha256 "fd8c994af5516edd7921da3eab473ec160ef55921de4e4af2c55276e3dba049a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Checkend/checkend-cli/releases/download/v1.0.0/ce_1.0.0_linux_arm64.tar.gz"
-      sha256 "7a89b072fddc190b7fbd152f79cded74c20d25c628e99dd6beb621a6494c8aed"
+      url "https://github.com/Checkend/checkend-cli/releases/download/v1.1.0/ce_1.1.0_linux_arm64.tar.gz"
+      sha256 "a9d76d112245c7a4e46539e42ba2d03af09b632ed41012a1f1294a621991a7e6"
     end
     on_intel do
-      url "https://github.com/Checkend/checkend-cli/releases/download/v1.0.0/ce_1.0.0_linux_amd64.tar.gz"
-      sha256 "534c967c8110653d0cd78ccd54af8df9ab651b2de0f8f784e427291b599a1c6c"
+      url "https://github.com/Checkend/checkend-cli/releases/download/v1.1.0/ce_1.1.0_linux_amd64.tar.gz"
+      sha256 "3e66cce6d4453245de4254fc4de26249c14b95186785c12102927f0069c4f6e1"
     end
   end
 
